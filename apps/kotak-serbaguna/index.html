@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Kotak Serbaguna — Alat Foto, PDF, QR & Kalkulator Gratis</title>
+    <meta name="description" content="Kompres foto, gabung PDF, bikin QR, generator password, hitung umur & weton, dan banyak lagi. Gratis, tanpa daftar, file tidak di-upload." />
+    <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f0e0d" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:title" content="Kotak Serbaguna" />
+    <meta property="og:description" content="Semua alat kecil yang kamu butuhin, di satu kotak. Gratis & privat." />
+    <script>
+      try {
+        const t = localStorage.getItem('ks-theme');
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
