@@ -10,8 +10,8 @@
   --color-ink: #10201d;
   --shadow-soft: 0 1px 2px rgb(16 32 29 / 0.04), 0 10px 28px -14px rgb(16 32 29 / 0.16);
   --shadow-lift: 0 2px 4px rgb(16 32 29 / 0.05), 0 24px 48px -20px rgb(16 32 29 / 0.3);
-  --animate-pop: pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
-  --animate-fade-up: fade-up 0.4s ease-out both;
+  --animate-pop: pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards;
+  --animate-fade-up: fade-up 0.4s ease-out backwards;
   --animate-shake: shake 0.4s ease-in-out;
   --animate-float: float 3s ease-in-out infinite;
 }
