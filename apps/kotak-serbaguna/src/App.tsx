@@ -417,7 +417,11 @@ function Footer() {
     <footer className="border-t border-stone-200 py-10 dark:border-stone-800">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-center text-sm text-stone-500 sm:flex-row sm:px-6 sm:text-left dark:text-stone-400">
         <p>
-          <span className="font-bold text-stone-700 dark:text-stone-200">Kotak Serbaguna</span> · Semua proses terjadi di browser kamu. Tidak ada file yang dikirim ke server.
+          <span className="font-bold text-stone-700 dark:text-stone-200">Kotak Serbaguna</span> · Semua proses terjadi di browser kamu. Tidak ada file yang dikirim ke server. Dibuat oleh{' '}
+          <a href="https://audhyno.vercel.app" className="underline underline-offset-2 hover:text-stone-700 dark:hover:text-stone-200" target="_blank" rel="noopener">
+            Dude Audhyno Danarto
+          </a>
+          .
         </p>
         <p>Tip: tekan <kbd className="rounded border border-stone-300 px-1 text-xs dark:border-stone-700">/</kbd> untuk cari alat</p>
       </div>

@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Download, Droplet, Flame, HeartPulse, Scale, Trash2, Upload } from 'lucide-react'
-import { cx, Modal, Segmented, Stepper, Toggle } from '../components/ui'
+import { cx, MadeBy, Modal, Segmented, Stepper, Toggle } from '../components/ui'
 import { ACTIVITY, bmi, bmiCat, bmr, fmt, getState, iso, kcalTarget, macroTargets, replaceState, setState, tdee, useStore, waterTarget, type Profile, type State } from '../lib/store'
 
 const DEFAULT: Profile = { name: '', sex: 'P', age: 25, height: 160, weight: 58, activity: 1.375, goal: 'jaga', pace: 0.5 }
@@ -206,6 +206,7 @@ export function Onboarding() {
             <span key={i} className={cx('h-1.5 rounded-full transition-all', i === step ? 'w-6 bg-rose-500' : 'w-1.5 bg-rose-950/15 dark:bg-white/20')} />
           ))}
         </div>
+        <MadeBy className="mt-6" />
       </div>
     </div>
   )

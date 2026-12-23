@@ -6,6 +6,18 @@ export function cx(...c: (string | number | false | null | undefined)[]) {
   return c.filter(Boolean).join(' ')
 }
 
+/** Who made this. At the bottom of every page and of the welcome. */
+export function MadeBy({ className }: { className?: string }) {
+  return (
+    <p className={cx('muted text-center text-xs', className)}>
+      Dibuat oleh{' '}
+      <a href="https://audhyno.vercel.app" className="underline underline-offset-2" target="_blank" rel="noopener">
+        Dude Audhyno Danarto
+      </a>
+    </p>
+  )
+}
+
 export function Segmented<T extends string | number>({
   value,
   onChange,

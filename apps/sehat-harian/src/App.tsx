@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { ChevronLeft, ChevronRight, Droplet, Dumbbell, Flame, House, LineChart, Moon, Sun, UserRound, UtensilsCrossed } from 'lucide-react'
-import { cx } from './components/ui'
+import { cx, MadeBy } from './components/ui'
 import { addDays, dayLabel, iso, streak, useStore } from './lib/store'
 import Today from './screens/Today'
 import Food from './screens/Food'
@@ -116,6 +116,7 @@ export default function App() {
           {tab === 'progres' && <Progress />}
         </div>
       </main>
+      <MadeBy className="px-4 pt-10" />
 
       <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-rose-950/[0.06] bg-white/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl md:hidden dark:border-white/5 dark:bg-night/90">
         <div className="grid grid-cols-5">

@@ -86,6 +86,12 @@ export default function App() {
         {route.name === 'home' && <Home go={go} />}
         {route.name === 'cards' && <Cards />}
       </main>
+      <footer className="px-4 pt-10 text-center text-xs text-stone-500 dark:text-teal-100/60">
+        Dibuat oleh{' '}
+        <a href="https://audhyno.vercel.app" className="underline underline-offset-2" target="_blank" rel="noopener">
+          Dude Audhyno Danarto
+        </a>
+      </footer>
       <nav className="fixed inset-x-0 bottom-0 z-30 border-t border-teal-900/[0.06] bg-white/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl sm:hidden dark:border-white/5 dark:bg-[#0b1513]/90">
         <div className="grid grid-cols-4">
           <NavBtn active={route.name === 'home'} onClick={() => go({ name: 'home' })} icon={<House className="size-5" />} label="Beranda" />
